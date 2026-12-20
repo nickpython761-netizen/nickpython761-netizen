@@ -4,7 +4,7 @@
 
 
 ## 🌐 Socials:
-[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Python Nick) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nickpython761@gmail.com) 
+[email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nickpython761@gmail.com) 
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
